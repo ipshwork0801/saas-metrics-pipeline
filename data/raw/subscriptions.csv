@@ -1,0 +1,21 @@
+subscription_id,customer_id,company_name,plan,mrr,start_date,end_date,status,expansion_mrr,contraction_mrr
+1,101,TechCorp,Enterprise,5000,2023-01-01,,active,500,0
+2,102,DataFlow,Professional,2000,2023-01-15,2023-06-15,churned,0,0
+3,103,CloudBase,Enterprise,8000,2023-02-01,,active,1000,0
+4,104,RetailMax,Starter,500,2023-02-15,2023-08-15,churned,0,0
+5,105,FinTech Pro,Enterprise,12000,2023-03-01,,active,2000,0
+6,106,HealthSync,Professional,3000,2023-03-15,2023-09-15,churned,0,0
+7,107,ShopEasy,Starter,500,2023-04-01,,active,0,0
+8,108,DataVault,Enterprise,7000,2023-04-15,,active,500,0
+9,109,MedTech,Professional,2500,2023-05-01,2023-10-01,churned,0,0
+10,110,CloudSales,Starter,500,2023-05-15,,active,0,0
+11,111,FinanceHub,Enterprise,9000,2023-06-01,,active,1500,0
+12,112,RetailPro,Professional,2000,2023-06-15,,active,0,500
+13,113,TechBase,Starter,500,2023-07-01,2023-11-01,churned,0,0
+14,114,DataSync,Enterprise,15000,2023-07-15,,active,3000,0
+15,115,HealthBase,Professional,2500,2023-08-01,,active,0,0
+16,116,CloudFlow,Enterprise,6000,2023-08-15,,active,1000,0
+17,117,RetailSync,Starter,500,2023-09-01,2023-12-01,churned,0,0
+18,118,FinBase,Professional,3000,2023-09-15,,active,0,0
+19,119,MedSync,Enterprise,10000,2023-10-01,,active,2000,0
+20,120,TechFlow,Professional,2000,2023-10-15,,active,0,500

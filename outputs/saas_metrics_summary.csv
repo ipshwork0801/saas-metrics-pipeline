@@ -1,0 +1,11 @@
+metric,value
+Total MRR,82500.0
+Total ARR,990000.0
+Expansion MRR,11500.0
+Contraction MRR,1000.0
+Churned MRR,9000.0
+Net New MRR,93000.0
+Active Customers,14.0
+Churned Customers,6.0
+Churn Rate %,30.0
+NRR %,101.6

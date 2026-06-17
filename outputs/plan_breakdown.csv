@@ -1,0 +1,4 @@
+plan,customers,total_mrr,avg_mrr,expansion,arr,mrr_percentage
+Enterprise,8,72000,9000.0,11500,864000,87.3
+Professional,4,9500,2375.0,0,114000,11.5
+Starter,2,1000,500.0,0,12000,1.2
